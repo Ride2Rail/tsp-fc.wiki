@@ -31,8 +31,8 @@ Section ***"running"***:
 - ***"scores"*** - if  value __"minmax_score"__ is used, the minmax approach is used for normalization of weights, otherwise, the __"z-score"__ approach is used. 
 
 Section ***"cache"***: 
-- ***"host"*** - host address where the cache service that should be accessed by ***"price-fc"*** feature collector is available
-- ***"port"*** - port number where the cache service that should be accessed used by ***"price-fc"*** feature collector is available
+- ***"host"*** - host address where the cache service that should be accessed by ***"tsp-fc"*** feature collector is available
+- ***"port"*** - port number where the cache service that should be accessed used by ***"tsp-fc"*** feature collector is available
 
 **Example of the configuration file** ***"tsp.conf"***:
 ```bash
@@ -53,14 +53,10 @@ port = 6379
 # Usage
 ### Local development (debug on)
 ```bash
-$ python3 price.py
+$ python3 tsp.py
  * Serving Flask app "price" (lazy loading)
  * Environment: development
  * Debug mode: on
- * Running on http://127.0.0.1:5001/ (Press CTRL+C to quit)
- * Restarting with stat
- * Debugger is active!
- * Debugger PIN: 441-842-797
 ```
 
 ### Example Request
@@ -70,12 +66,3 @@ $ curl --header 'Content-Type: application/json' \
        --data '{"request_id": "123x" }' \
          http://localhost:5001/compute
 ```
-
-
-
-## API for exchange rates:
-Implemented API is reading exchange rates from the service provided by the European Central Bank 
-[https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)
-
-
-
