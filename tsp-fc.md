@@ -24,7 +24,7 @@ Computation can be executed from ***["tsp.py"](https://github.com/Ride2Rail/tsp-
 
 # Configuration
 
-The following values of parameters can be defined in the configuration file ***"price.conf"***.
+The following values of parameters can be defined in the configuration file ***"tsp.conf"***.
 
 Section ***"running"***:
 - ***"verbose"*** - if value __"1"__ is used, then feature collector is run in the verbose mode,
@@ -34,16 +34,16 @@ Section ***"cache"***:
 - ***"host"*** - host address where the cache service that should be accessed by ***"price-fc"*** feature collector is available
 - ***"port"*** - port number where the cache service that should be accessed used by ***"price-fc"*** feature collector is available
 
-**Example of the configuration file** ***"price.conf"***:
+**Example of the configuration file** ***"tsp.conf"***:
 ```bash
 [service]
-name = price
+name = tsp
 type = feature collector
-developed_by = Lubos Buzna <https://github.com/lubos31262> and Milan Straka <https://github.com/bioticek>
+developed_by = Lubos Buzna <lubos(dot)buzna(at)fri(dot)uniza(dot)sk> and Milan Straka<milan(dot)straka(at)fri(dot)uniza(dot)sk>
 
 [running]
 verbose = 1
-scores  = minmax_scores
+scores  = z_scores
 
 [cache]
 host = cache
