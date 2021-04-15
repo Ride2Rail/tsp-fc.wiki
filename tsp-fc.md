@@ -19,7 +19,7 @@ Computation can be executed from ***["tsp.py"](https://github.com/Ride2Rail/tsp-
             normalization of weights a dedicated procedure implemented in the unit ***"[normalization.py](https://github.com/Ride2Rail/r2r-offer-utils/wiki/normalization.py)"*** are utilized. By default "z-scores" are used to normalize data.
 
 
-***Phase IV:*** Storing of the results produced by "tsp-fc" to cache. A dedicated procedure defined for
+***Phase III:*** Storing of the results produced by "tsp-fc" to cache. A dedicated procedure defined for
             this purpose in the unit ***"[cache_operations.py](https://github.com/Ride2Rail/r2r-offer-utils/wiki/cache_operations.py)"*** is utilized.
 
 # Configuration
